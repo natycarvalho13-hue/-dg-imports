@@ -1,0 +1,4 @@
+NEXT_PUBLIC_BASE_URL=https://dgmultimarcas.vercel.app
+MP_ACCESS_TOKEN=SEU_TOKEN_PRODUCAO
+MP_PUBLIC_KEY=SUA_PUBLIC_KEY
+FROM_EMAIL=contato@dgimports.com
